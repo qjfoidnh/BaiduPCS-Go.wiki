@@ -26,11 +26,13 @@ https://pan.baidu.com/union/doc/Jl0j9pza3
 
 根据百度开发文档，构造链接：
 > https://openapi.baidu.com/oauth/2.0/authorize?response_type=token&client_id=bbbbb&redirect_uri=oob&scope=netdisk
+
 要替换的client_id即为应用的AppKey值
 
 请求该链接后，选择登录并授权，页面会跳转至一个链接，链接具体组成如下：
-> https://openapi.baidu.com/oauth/2.0/login_success#expires_in=2592000&access_token=<access_token>&session_secret=&session_key=&scope=basic+netdisk
-这段链接中access_token=后面的值即为秒传转存所需的accessToken
+> https://openapi.baidu.com/oauth/2.0/login_success#expires_in=2592000&access_token=xxxxxxxxx&session_secret=&session_key=&scope=basic+netdisk
+
+这段链接中access_token=后面的xxxxxxxxx即为秒传转存所需的accessToken
 
 【5】更新token
 
